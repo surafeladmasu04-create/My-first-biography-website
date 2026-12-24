@@ -1,6 +1,7 @@
 # My-first-biography-website
 My first website created using HTML and CSS! 
+This project is a personal biography website designed to introduce who I am, my background, educational interests, skills, hobbies, and future aspirations. It provides visitors with an opportunity to learn about my personality, academic interests, personal development, and ambitions.
 
-This project is a personal biography website designed to introduce me, my background, educational journey, interests, skills, achievements, hobbies, and future aspirations. It provides a glimpse into who I am, what I am passionate about, and what I hope to accomplish in the future. The website also highlights my journey as a young STEM learner, my growing interest in technology, programming, and innovation, and my commitment to continuous learning and self-development.
+The website highlights my journey as a young STEM learner, my passion for mathematics, science, programming, cybersecurity, and aviation, as well as my commitment to continuous learning and self-improvement.
 
-Developed using HTML and CSS, this project represents one of my first steps into web development. It serves as a platform to showcase my creativity, practice my coding skills, and express my personal identity through technology. More importantly, it reflects my belief that every great achievement begins with curiosity, learning, and the courage to turn ideas into reality.
+Developed using HTML and CSS, this project represents my growing interest in web development and my journey into the world of programming. It also serves as a platform to express my creativity, practise my coding skills, and present my personal identity on the web. Ultimately, this project reflects my curiosity, ambitions, and determination to turn ideas into reality through technology.
